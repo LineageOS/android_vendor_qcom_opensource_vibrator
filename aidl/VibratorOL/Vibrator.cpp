@@ -75,6 +75,7 @@ namespace vibrator {
 #define MSM_CPU_PINEAPPLE       557
 #define MSM_CPU_SUN             618
 #define MSM_CPU_CANOE           660
+#define MSM_CPU_WHALE           722
 
 #define test_bit(bit, array)    ((array)[(bit)/8] & (1<<((bit)%8)))
 
