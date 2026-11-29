@@ -123,6 +123,24 @@
       "parentUuid": "59a113d9_580f5301",
       "revId": "f89ce10d88ada57c307904afba58ade12b4b3377",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83313c75_81a72056",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-11-29T12:58:19Z",
+      "side": 1,
+      "message": "I\u0027d kindly asked for you all to not kill current richtap impl, the sm8450 in current bringup state depends on it, as well as we loose some features and quality if we drop libaacvibrator (particularly for this impl, the continious waweform quality will degrade heavily). The ideal impl, I think, would be to still wire up libaacvibrator for continious effects, and for richtap extention for apps (stock does this, most goes via qcom interface, with continious and richtap ext via libaacvibrator or libsivibrator). \n\nAs well as not nearly half of richtap-supported devices even have \u0027RICHTAP_ACTIVATE_NODE\u0027 and only relies on /dev/awinic_haptic (for example all of sm8450 and (inspecting the binary, since I don\u0027t have device on hand) salami are examples of this",
+      "parentUuid": "493d9eab_80e34265",
+      "revId": "f89ce10d88ada57c307904afba58ade12b4b3377",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
