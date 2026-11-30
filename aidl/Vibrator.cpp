@@ -62,7 +62,7 @@ private:
     std::shared_ptr<VibratorSelector> mVibSelector;
 public:
     VibratorPrivate() {
-        mSupportCL = mVibratorOL.mSupportVISense && VibratorCL::isSoCSupported();
+        mSupportCL = mVibratorOL.mSupportVISense;
         mVibSelector = nullptr;
         mSelectedVibrator = &mVibratorOL;
         int32_t ret;
