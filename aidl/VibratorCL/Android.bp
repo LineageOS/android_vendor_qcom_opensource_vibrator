@@ -19,6 +19,7 @@ cc_library_shared {
         "android.hardware.vibrator-V2-ndk",
         "libbinder_ndk",
         "liblog",
+        "libsoc_helper",
     ] + select(soong_config_variable("qti_vibrator", "libpalclient_namespace"), {
         any @ value: ["//" + value + ":libpalclient"],
         default: [],
