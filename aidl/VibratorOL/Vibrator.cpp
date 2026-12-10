@@ -579,9 +579,9 @@ ndk::ScopedAStatus VibratorOL::getCapabilities(int32_t* _aidl_return) {
     if (ff.mSupportEffects) {
         *_aidl_return |= IVibrator::CAP_PERFORM_CALLBACK;
         int32_t primitiveDuration = 0;
-        uint32_t primitiveId = static_cast<uint32_t>(CompositePrimitive::CLICK);
-        getPrimitiveDurationFromSysfs(primitiveId, &primitiveDuration);
-        if (primitiveDuration != 0)
+        std::vector<CompositePrimitive> supportedPrimitives;
+        getSupportedPrimitives(&supportedPrimitives);
+        if (supportedPrimitives.size() > 0)
             *_aidl_return |= IVibrator::CAP_COMPOSE_EFFECTS;
     }
     if (ff.mSupportExternalControl)
