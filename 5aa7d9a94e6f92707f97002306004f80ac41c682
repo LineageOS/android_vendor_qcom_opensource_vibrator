@@ -16,6 +16,24 @@
       "message": "https://review.lineageos.org/c/LineageOS/android_vendor_qcom_opensource_vibrator/+/517028",
       "revId": "5aa7d9a94e6f92707f97002306004f80ac41c682",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f2795b1_f4dbf285",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28798
+      },
+      "writtenOn": "2026-12-23T13:51:49Z",
+      "side": 1,
+      "message": "oh sorry I tried to find it on gerrit, but missed it.",
+      "parentUuid": "0164f284_b375e5e0",
+      "revId": "5aa7d9a94e6f92707f97002306004f80ac41c682",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
