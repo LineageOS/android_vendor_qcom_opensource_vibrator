@@ -36,6 +36,7 @@
 #ifndef VIBRATOR_SELECTOR_H
 #define VIBRATOR_SELECTOR_H
 
+#include <memory>
 #include <vector>
 #include <expat.h>
 
